@@ -1,0 +1,83 @@
+*{
+    box-sizing: border-box;
+}
+body{
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;       
+  background: linear-gradient(orange,white,rgb(79, 182, 79));
+  font-family: Arial, sans-serif;
+}
+#Form-Container{
+    padding: 25px 50px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    width: 350px;
+}
+#Form-Container h1{
+    align-items: center;
+    text-align: center;
+    margin-bottom: 20px;
+}
+#Form-Container input[type="text"],
+    #Form-Container input[type="email"],
+    #Form-Container input[type="password"],
+    #Form-Container input[type="datetime-local"] {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      box-sizing: border-box;
+      font-size: 14px;
+    }
+#Radio-Group{
+    margin: 0 10px;
+}
+#Radio-Group label{
+    margin-right: 10px;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+#check-group input[type="checkbox"]{
+    transform: scale(1.5);
+}
+#check-group label{
+    margin-right: 10px;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+#form-action button{
+   width: 100%;
+   padding: 12px;
+   border-radius: 10px;
+   margin-top: 10px;
+   font-size: 20px;
+   cursor: pointer;
+}
+#form-action button:hover{
+    background-color: black;
+    color: aliceblue;
+}
+@media (max-width: 480px) {
+  #form-container {
+    padding: 15px;
+  }
+  #form-action button {
+    font-size: 14px;
+    padding: 8px;
+  }
+}
+
+/* tablet tweaks */
+@media (min-width: 481px) and (max-width: 768px) {
+  #form-container {
+    max-width: 500px;
+  }
+  #form-action button {
+    font-size: 15px;
+  }
+}
